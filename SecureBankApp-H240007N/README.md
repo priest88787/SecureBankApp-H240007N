@@ -8,7 +8,7 @@ All data (users, accounts, transactions) are securely stored in text files with 
 ---
 
  Student Details
-- **Name:** [Tadiwa Chimasha]
+- **Name:** Tadiwa Chimasha
 - **Registration Number:** H240007N
 
 ---
